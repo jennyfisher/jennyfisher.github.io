@@ -5,16 +5,14 @@ title: People
 
 ## Current Students
 
-**[Beth Killen](https://www.linkedin.com/in/beth-killen-7b780816a/)**, PhD 2024-<br/>
-       Primary supervisor: Scott Kable (UNSW)
-
-**[Bakhat Rawat](https://www.linkedin.com/in/bakhat-rawat-012233139/)**, MPhil 2023-<br/>
-       Co-supervisors: Nicholas Deutscher, Jennifer Powell (CSIRO)
+**[Beth Killen](https://www.linkedin.com/in/beth-killen-7b780816a/)**, PhD 2024-present<br/>
+       Primary supervisor: Christopher Hansen (UNSW)
               
 
 ## Alumni
 
 **Stephen MacFarlane**, Honours 2021, PhD 2022-2026<br/>
+**[Bakhat Rawat](https://www.linkedin.com/in/bakhat-rawat-012233139/)**, MPhil 2023-2026<br/>
 **[Paolo Sebastianelli](https://www.linkedin.com/in/paolosebastianelli/)**, Postdoc 2023-2025, now at Australian National University<br/>
 **[Dominique Bally Kpokro](https://www.linkedin.com/in/bally-dominique-kpokro-phd-b7a33915/)**, PhD 2021-2025, now at African Centre for Environmental Health<br/>
 **[Sandra Koenigseder](https://www.linkedin.com/in/sandra-koenigseder-7a3909121/)**, PhD 2020-2024, now at University of Tasmania<br/>
