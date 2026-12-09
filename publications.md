@@ -9,6 +9,7 @@ Group members listed in **bold**.
 
 ## In Review
 
+1. Langenfelds, R., É.-A. Guérette, S.S. John, **J.A. Fisher**, B. Bukosa, Z.M. Loh, P.B. Krummel, D. Spencer, A.R. Stavert, B.L. Dunse, C.G. Caldow, Issy N. Borley, J. Ramirez Gamboa, B.J. Mitrevski, C.T. Roulston, N.M. Deutscher. 	CO and H2 Emissions from the 2019/20 Australian Wildfires. In review for *Journal of Geophysical Research – Atmospheres*, 2026.
 1.	Roy, E.M., A. Feiberg, J. Chen, T. Dlamini, **J.A. Fisher**, J. Powell, A. Domergue, O. Magand, M.F. Andrade-Flores, J. Harnwell, J. Ward, N.E. Selin. Variability-based constraints on regional gaseous elemental mercury fluxes. In review for *Journal of Geophysical Research – Atmospheres*, 2026.
 
 
