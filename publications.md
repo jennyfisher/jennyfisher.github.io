@@ -10,11 +10,13 @@ Group members listed in **bold**.
 ## In Review
 
 1. Langenfelds, R., É.-A. Guérette, S.S. John, **J.A. Fisher**, B. Bukosa, Z.M. Loh, P.B. Krummel, D. Spencer, A.R. Stavert, B.L. Dunse, C.G. Caldow, Issy N. Borley, J. Ramirez Gamboa, B.J. Mitrevski, C.T. Roulston, N.M. Deutscher. 	CO and H2 Emissions from the 2019/20 Australian Wildfires. In review for *Journal of Geophysical Research – Atmospheres*, 2026.
-1.	Roy, E.M., A. Feiberg, J. Chen, T. Dlamini, **J.A. Fisher**, J. Powell, A. Domergue, O. Magand, M.F. Andrade-Flores, J. Harnwell, J. Ward, N.E. Selin. Variability-based constraints on regional gaseous elemental mercury fluxes. In review for *Journal of Geophysical Research – Atmospheres*, 2026.
 
 
 
 ## Refereed
+
+
+1.	Roy, E.M., A. Feiberg, J. Chen, T. Dlamini, **J.A. Fisher**, J. Powell, A. Domergue, O. Magand, M.F. Andrade-Flores, J. Harnwell, J. Ward, N.E. Selin. Variability-based constraints on regional gaseous elemental mercury fluxes. *Journal of Geophysical Research – Atmospheres*, accepted 14 Dec 2026.
 
 1. Bell, M.L., H.M. Choi, G. Dhamrait, X. Feng, **J.A. Fisher**, D. Foo, Y. Guo, S. Heo, T. Liu, M. Val Martin, L. Mickley, S.D. Nyadanu, G. Periera, J. Son, Y. Song, R.K. Stewart. Australian Wildfires and Perinatal Health Risks. Health Effects Institute Research Report 244, 53pp, 2026. [[read](https://www.healtheffects.org/publication/australian-wildfires-and-perinatal-health-risks)]
 
